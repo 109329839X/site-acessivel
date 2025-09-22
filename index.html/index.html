@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Acessível</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bem-vindo ao Site Acessível</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Início</h2>
+      <p>Este é um site de exemplo para praticar acessibilidade.</p>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p>Acessibilidade digital garante que todos possam navegar e entender o conteúdo.</p>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <button id="acessibilidade" aria-label="Opções de acessibilidade">⚙️</button>
+
+  <div id="opcoes-acessibilidade" class="hidden">
+    <button id="alto-contraste">Alto Contraste</button>
+    <button id="aumentar-fonte">Aumentar Fonte</button>
+    <button id="diminuir-fonte">Diminuir Fonte</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
